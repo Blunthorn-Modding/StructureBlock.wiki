@@ -19,13 +19,13 @@ There should be an option to unlock a structure at a certain location. The condi
 
 ## config.json 
 ```yaml
-use_expanded_boundingbox: true/false         #decide if the mod should use a small or large bounding box
-utilize_modpack_config: true/false           #decide if the modpack config file should be used
-utilize_mod_configs: true/false              #decide if the locking information from a structure mod should be used, if available
-notify_player_on_breaking: true/false        #decide if the player get's notified of a locked structure when breaking a block
-notify_player_on_entering: true/false        #decide if the player get's notified of a locked structure when getting near a structure
-allow_structure_unlock: true/false           #decide if structure can be unlocked after condition X is met
-operator_by_pass: true/false                 #decide if operators can bypass breaking and placement restrictions
+use_expanded_boundingbox: true/false          #decide if the mod should use a small or large bounding box
+utilize_locked_structures_config: true/false  #decide if the locked_structures config file should be used
+utilize_datapack_configs: true/false          #decide if the locking information from structure datapacks should be used, if available
+notify_player_on_breaking: true/false         #decide if the player get's notified of a locked structure when breaking a block
+notify_player_on_entering: true/false         #decide if the player get's notified of a locked structure when getting near a structure
+allow_structure_unlock: true/false            #decide if structure can be unlocked after condition X is met
+operator_by_pass: true/false                  #decide if operators can bypass breaking and placement restrictions
 ```
 ## locked_structures.json
 ```json
