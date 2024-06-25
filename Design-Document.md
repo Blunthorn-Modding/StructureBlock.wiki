@@ -19,17 +19,19 @@ If a structure is locked the players should be made aware of it with two ways:
 There should be an option to unlock a structure at a certain location. The condition for unlocking a structure needs to be defined in the partial lock config. 
 
 ## config.json 
-<br>`structure-bounding-box: narrow/expanded      //determine the size of the bounding box`</br>
-<br>`utilize-modpack-config: true/false           //decide if the modpack config file should be used`</br>
-<br>`utilize-mod-configs: true/false              //decide if the locking information from a structure mod should be used, if available`</br>
-<br>`notify-player-on-breaking: true/false        //decide if the player get's notified of a locked structure when breaking a block`</br>
-<br>`notify-player-on-entering: true/false        //decide if the player get's notified of a locked structure when getting near a structure`</br>
-<br>`allow-structure-unlock: true/false           //decide if structure can be unlocked after condition X is met`</br>
-
+```
+structure-bounding-box: narrow/expanded      //determine the size of the bounding box
+utilize-modpack-config: true/false           //decide if the modpack config file should be used
+utilize-mod-configs: true/false              //decide if the locking information from a structure mod should be used, if available
+notify-player-on-breaking: true/false        //decide if the player get's notified of a locked structure when breaking a block
+notify-player-on-entering: true/false        //decide if the player get's notified of a locked structure when getting near a structure
+allow-structure-unlock: true/false           //decide if structure can be unlocked after condition X is met
+```
 ## locked_structures.json
-<br>`breaking_and_placement: {}`</br>
-<br>`breaking: {}`</br>
-<br>`placement:{}`</br>
-
+```
+breaking_and_placement: {}
+breaking: {}
+placement:{}
+```
 
 ## MVP
