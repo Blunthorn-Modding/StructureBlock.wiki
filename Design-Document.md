@@ -35,4 +35,32 @@ allow_structure_unlock: true/false           #decide if structure can be unlocke
 }
 ```
 
-## MVP
+## Partial Lock Datapack structure
+To allow the partial locking of structures as defined above a datapack with the following structure needs to be created:
+
+```
+├── Datapack Main Folder
+│   ├── data
+│   │   ├── structureLock
+│   │   │   ├── structures
+│   │   │   │   ├── structure_example_1.json
+│   │   │   │   ├── structure_example_2.json
+│   │   │   │   ├── structure_example_3.json
+│   ├── pack.mcmeta
+│   ├── pack.png
+```
+
+### structure_example_1.json
+```json
+{
+"block_all_breaking": true/false,
+"block_all_placement": true/false,
+"unlock_criteria": "",
+"structure_discovery_message": "Lorem ipsum....",
+"structure_discovery_info": "These blocks can be broken....",
+"display_structure_discovery_info": true/false,
+"breaking_and_placement": [],
+"breaking": [],
+"placement": []
+}
+```
