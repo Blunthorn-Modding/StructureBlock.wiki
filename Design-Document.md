@@ -19,7 +19,7 @@ There should be an option to unlock a structure at a certain location. The condi
 
 ## config.json 
 ```
-use_expanded_boundingbox: true/expanded      //decide if the mod should use a small or large bounding box
+use_expanded_boundingbox: true/false         //decide if the mod should use a small or large bounding box
 utilize_modpack_config: true/false           //decide if the modpack config file should be used
 utilize_mod_configs: true/false              //decide if the locking information from a structure mod should be used, if available
 notify_player_on_breaking: true/false        //decide if the player get's notified of a locked structure when breaking a block
