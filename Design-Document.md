@@ -25,6 +25,7 @@ utilize_mod_configs: true/false              #decide if the locking information 
 notify_player_on_breaking: true/false        #decide if the player get's notified of a locked structure when breaking a block
 notify_player_on_entering: true/false        #decide if the player get's notified of a locked structure when getting near a structure
 allow_structure_unlock: true/false           #decide if structure can be unlocked after condition X is met
+operator_by_pass: true/false                 #decide if operators can bypass breaking and placement restrictions
 ```
 ## locked_structures.json
 ```json
