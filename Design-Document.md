@@ -18,13 +18,13 @@ If a structure is locked the players should be made aware of it with two ways:
 There should be an option to unlock a structure at a certain location. The condition for unlocking a structure needs to be defined in the partial lock config, or can be unlocked via a command.
 
 ## config.json 
-```
-use_expanded_boundingbox: true/false         //decide if the mod should use a small or large bounding box
-utilize_modpack_config: true/false           //decide if the modpack config file should be used
-utilize_mod_configs: true/false              //decide if the locking information from a structure mod should be used, if available
-notify_player_on_breaking: true/false        //decide if the player get's notified of a locked structure when breaking a block
-notify_player_on_entering: true/false        //decide if the player get's notified of a locked structure when getting near a structure
-allow_structure_unlock: true/false           //decide if structure can be unlocked after condition X is met
+```yaml
+use_expanded_boundingbox: true/false         #decide if the mod should use a small or large bounding box
+utilize_modpack_config: true/false           #decide if the modpack config file should be used
+utilize_mod_configs: true/false              #decide if the locking information from a structure mod should be used, if available
+notify_player_on_breaking: true/false        #decide if the player get's notified of a locked structure when breaking a block
+notify_player_on_entering: true/false        #decide if the player get's notified of a locked structure when getting near a structure
+allow_structure_unlock: true/false           #decide if structure can be unlocked after condition X is met
 ```
 ## locked_structures.json
 ```json
