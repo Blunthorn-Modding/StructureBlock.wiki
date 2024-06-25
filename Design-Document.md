@@ -56,6 +56,7 @@ To allow the partial locking of structures as defined above a datapack with the 
 "block_all_breaking": true/false,
 "block_all_placement": true/false,
 "unlock_criteria": "",
+"utilize_unlock_criteria": true/false,
 "structure_discovery_message": "Lorem ipsum....",
 "structure_discovery_info": "These blocks can be broken....",
 "display_structure_discovery_info": true/false,
