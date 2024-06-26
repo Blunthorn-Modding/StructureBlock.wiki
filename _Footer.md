@@ -1,0 +1,1 @@
+If you have any questions or feature requests, you can [create an issue](https://github.com/WouterB15/StructureBlock/issues/new) or join our [Discord server](https://discord.com/invite/8z63AhuDZg).
