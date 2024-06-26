@@ -64,6 +64,3 @@ Sometimes, you want a lot of structures to be protected. That's why we're introd
 ```
 Now, any structure ID that starts with `minecraft:village_` will be blocked. The `*` wildcard can be placed anywhere in the ID. Adding `*_desert` as a locked ID, would block any ID, from **ANY** mod that ends on `_desert`. <br>
 <br>
-
-***
-If you have any questions or feature requests, you can [create an issue](https://github.com/WouterB15/StructureBlock/issues/new) or join our [Discord server](https://discord.com/invite/8z63AhuDZg).
